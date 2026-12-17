@@ -1,0 +1,110 @@
+[
+  {
+    "testName": "Valid Login",
+    "email": "alisalama43@gmail.com",
+    "password": "123456",
+    "expectedType": "success"
+  },
+  {
+    "testName": "Invalid Email Format - Missing Domain",
+    "email": "di",
+    "password": "SomePassword123!",
+    "expectedType": "emailValidation"
+  },
+  {
+    "testName": "Invalid Email Format - Missing At Sign",
+    "email": "user.elsokhna.com",
+    "password": "SomePassword123!",
+    "expectedType": "emailValidation"
+  },
+  {
+    "testName": "Invalid Email Format - Double At Sign",
+    "email": "user@@elsokhna.com",
+    "password": "SomePassword123!",
+    "expectedType": "emailValidation"
+  },
+  {
+    "testName": "Empty Email",
+    "email": "",
+    "password": "WrongPass123!",
+    "expectedType": "emailValidation"
+  },
+  {
+    "testName": "Empty Password",
+    "email": "user@elsokhna.com",
+    "password": "",
+    "expectedType": "passwordValidation"
+  },
+  {
+    "testName": "Empty Email and Password",
+    "email": "",
+    "password": "",
+    "expectedType": "emailValidation"
+  },
+  {
+    "testName": "Whitespace Only Email",
+    "email": "   ",
+    "password": "SomePassword123!",
+    "expectedType": "emailValidation"
+  },
+  {
+    "testName": "Wrong Password",
+    "email": "wronguser@elsokhna.com",
+    "password": "WrongPass123!",
+    "expectedType": "generalError"
+  },
+  {
+    "testName": "Unregistered Email",
+    "email": "notfound999@elsokhna.com",
+    "password": "ValidPassword123!",
+    "expectedType": "generalError"
+  },
+  {
+    "testName": "Email With Leading and Trailing Spaces",
+    "email": "  wronguser@elsokhna.com  ",
+    "password": "WrongPass123!",
+    "expectedType": "generalError"
+  },
+  {
+    "testName": "SQL Injection - Classic OR Bypass",
+    "email": "' OR '1'='1",
+    "password": "' OR '1'='1",
+    "expectedType": "emailValidation"
+  },
+  {
+    "testName": "SQL Injection - Comment Termination",
+    "email": "admin@elsokhna.com'--",
+    "password": "anything",
+    "expectedType": "emailValidation"
+  },
+  {
+    "testName": "SQL Injection - Password Field",
+    "email": "wronguser@elsokhna.com",
+    "password": "' OR '1'='1' --",
+    "expectedType": "generalError"
+  },
+  {
+    "testName": "XSS Attempt in Email Field",
+    "email": "<script>alert('XSS')</script>",
+    "password": "Password123!",
+    "expectedType": "emailValidation"
+  },
+  {
+    "testName": "XSS Attempt in Password Field",
+    "email": "wronguser@elsokhna.com",
+    "password": "<img src=x onerror=alert(1)>",
+    "expectedType": "generalError"
+  },
+  {
+    "testName": "Very Long Email Boundary",
+    "email": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@elsokhna.com",
+    "password": "Password123!",
+    "expectedType": "generalError"
+  },
+  {
+    "testName": "Special Characters in Password",
+    "email": "wronguser@elsokhna.com",
+    "password": "!@#$%^&*()_+-=[]{}|;':\",./<>?",
+    "expectedType": "generalError"
+  }
+]

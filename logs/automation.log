@@ -1,0 +1,1081 @@
+2026-12-16 12:46:46.035 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\5g\AppData\Local\JetBrains\IntelliJIdea2026.3\temp-testng-customsuite.xml
+
+2026-12-16 12:52:55.848 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\5g\AppData\Local\JetBrains\IntelliJIdea2026.3\temp-testng-customsuite.xml
+
+2026-12-16 19:12:34.606 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\5g\AppData\Local\JetBrains\IntelliJIdea2026.3\temp-testng-customsuite.xml
+
+2026-12-16 19:12:54.429 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'di' into element: By.id: Email
+2026-12-16 19:13:03.345 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'djn' into element: By.id: Password
+2026-12-16 19:13:03.454 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-16 19:13:03.610 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: .validation-summary-errors, .alert-danger, .alert, div[role='alert'], form .text-danger
+2026-12-16 19:16:23.840 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\5g\AppData\Local\JetBrains\IntelliJIdea2026.3\temp-testng-customsuite.xml
+
+2026-12-16 19:16:28.481 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'di' into element: By.id: Email
+2026-12-16 19:16:28.610 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'djn' into element: By.id: Password
+2026-12-16 19:16:28.715 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-16 19:16:28.843 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: .validation-summary-errors, .alert-danger, .alert, div[role='alert'], form .text-danger
+2026-12-16 19:31:36.087 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\5g\AppData\Local\JetBrains\IntelliJIdea2026.3\temp-testng-customsuite.xml
+
+2026-12-16 19:31:41.234 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'di' into element: By.id: Email
+2026-12-16 19:31:41.388 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'djn' into element: By.id: Password
+2026-12-16 19:31:41.505 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 11:13:39.091 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\5g\AppData\Local\JetBrains\IntelliJIdea2026.3\temp-testng-customsuite.xml
+
+2026-12-17 11:14:04.867 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'di' into element: By.id: Email
+2026-12-17 14:12:54.958 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\5g\AppData\Local\JetBrains\IntelliJIdea2026.3\temp-testng-customsuite.xml
+
+2026-12-17 14:13:14.802 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'di' into element: By.id: Email
+2026-12-17 14:13:14.949 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'djn' into element: By.id: Password
+2026-12-17 14:13:15.057 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:32:37.768 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\5g\AppData\Local\JetBrains\IntelliJIdea2026.3\temp-testng-customsuite.xml
+
+2026-12-17 14:32:42.799 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'di' into element: By.id: Email
+2026-12-17 14:32:42.947 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'djn' into element: By.id: Password
+2026-12-17 14:32:43.053 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:33:40.190 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\5g\AppData\Local\JetBrains\IntelliJIdea2026.3\temp-testng-customsuite.xml
+
+2026-12-17 14:33:44.801 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'di' into element: By.id: Email
+2026-12-17 14:33:44.939 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'djn' into element: By.id: Password
+2026-12-17 14:33:45.050 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:37:32.313 [main] INFO  org.testng.internal.Utils - [XmlSuite] [WARN] 'parallel' value 'false' is no longer valid, defaulting to 'none'.
+2026-12-17 14:37:32.545 [main] WARN  org.testng.TestNG - Ignoring duplicate listener : io.qameta.allure.testng.AllureTestNg
+2026-12-17 14:37:32.545 [main] WARN  org.testng.TestNG - Ignoring duplicate listener : io.qameta.allure.testng.AllureTestNg
+2026-12-17 14:37:32.545 [main] WARN  org.testng.TestNG - Ignoring duplicate listener : io.qameta.allure.testng.AllureTestNg
+2026-12-17 14:37:32.545 [main] WARN  org.testng.TestNG - Ignoring duplicate listener : io.qameta.allure.testng.AllureTestNg
+2026-12-17 14:37:32.740 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: logs
+2026-12-17 14:37:34.143 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidCredentials ================
+2026-12-17 14:37:34.145 [main] ERROR io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2026-12-17 14:37:34.145 [main] ERROR io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 9eb73f62-db24-4517-8a8c-6c8401df38c2 not found
+2026-12-17 14:37:37.445 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 14:37:37.595 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 14:37:37.712 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:37:38.426 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 14:37:38.439 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testInvalidCredentials ================
+2026-12-17 14:37:38.440 [main] ERROR io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2026-12-17 14:37:38.440 [main] ERROR io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 783add49-2e44-4b0b-9528-df820862a697 not found
+2026-12-17 14:37:39.336 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidEmailFormat ================
+2026-12-17 14:37:39.337 [main] ERROR io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2026-12-17 14:37:39.337 [main] ERROR io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid e6c4a662-43e5-4bf5-9a7c-f13e7f3c5902 not found
+2026-12-17 14:37:42.697 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'fudhjndi@gmail.com' into element: By.id: Email
+2026-12-17 14:37:42.849 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'djywfgehn' into element: By.id: Password
+2026-12-17 14:37:42.958 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:37:53.555 [main] ERROR com.elsokhna.automation.listeners.TestListener - ================ FAILED TEST: testInvalidEmailFormat ================
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.cssSelector: span[data-valmsg-for='Email']
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.53.0', revision: '0501530 05015309ae5a7496b80e496f540d2ecf969532c7'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\5g\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50509}, goog:processID: 12128, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50509/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: bb567f0278f7c6aa89b72a80f6e86282
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.elsokhna.automation.pages.BasePage.waitForVisible(BasePage.java:27)
+	at com.elsokhna.automation.pages.BasePage.getElementText(BasePage.java:55)
+	at com.elsokhna.automation.pages.LoginPage.getEmailValidationMessage(LoginPage.java:45)
+	at com.elsokhna.automation.tests.LoginTest.testInvalidEmailFormat(LoginTest.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-12-17 14:37:53.781 [main] ERROR io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2026-12-17 14:37:53.783 [main] INFO  com.elsokhna.automation.utils.ScreenshotUtil - Captured and attached screenshot for test: testInvalidEmailFormat
+2026-12-17 14:37:53.783 [main] ERROR io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2026-12-17 14:37:53.783 [main] ERROR io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid ca61c772-485c-4425-9428-f464ab2614d4 not found
+2026-12-17 14:41:01.744 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\5g\AppData\Local\JetBrains\IntelliJIdea2026.3\temp-testng-customsuite.xml
+
+2026-12-17 14:41:01.785 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: target/allure-results
+2026-12-17 14:41:01.788 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: logs
+2026-12-17 14:41:01.789 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: screenshots
+2026-12-17 14:41:03.209 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidCredentials ================
+2026-12-17 14:41:06.769 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 14:41:06.938 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 14:41:07.047 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:41:07.382 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 14:41:07.393 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testInvalidCredentials ================
+2026-12-17 14:41:08.309 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidEmailFormat ================
+2026-12-17 14:41:12.434 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'fudhjndi@gmail.com' into element: By.id: Email
+2026-12-17 14:41:12.573 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'djywfgehn' into element: By.id: Password
+2026-12-17 14:41:12.688 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:41:23.416 [main] ERROR com.elsokhna.automation.listeners.TestListener - ================ FAILED TEST: testInvalidEmailFormat ================
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.cssSelector: span[data-valmsg-for='Email']
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.53.0', revision: '0501530 05015309ae5a7496b80e496f540d2ecf969532c7'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\5g\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50614}, goog:processID: 3768, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50614/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ffcb5671c4405c5686a19bed5dde3f51
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.elsokhna.automation.pages.BasePage.waitForVisible(BasePage.java:27)
+	at com.elsokhna.automation.pages.BasePage.getElementText(BasePage.java:55)
+	at com.elsokhna.automation.pages.LoginPage.getEmailValidationMessage(LoginPage.java:45)
+	at com.elsokhna.automation.tests.LoginTest.testInvalidEmailFormat(LoginTest.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+2026-12-17 14:41:23.614 [main] ERROR io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2026-12-17 14:41:23.615 [main] INFO  com.elsokhna.automation.utils.ScreenshotUtil - Captured and attached screenshot for test: testInvalidEmailFormat
+2026-12-17 14:41:23.615 [main] ERROR io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2026-12-17 14:41:23.616 [main] ERROR io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 7d40fc4c-ba72-4410-a4dd-674bb21c6d5c not found
+2026-12-17 14:43:30.897 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\5g\AppData\Local\JetBrains\IntelliJIdea2026.3\temp-testng-customsuite.xml
+
+2026-12-17 14:43:30.938 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: target/allure-results
+2026-12-17 14:43:30.943 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: logs
+2026-12-17 14:43:30.945 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: screenshots
+2026-12-17 14:43:32.237 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidCredentials ================
+2026-12-17 14:43:36.172 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 14:43:36.331 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 14:43:36.448 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:43:36.853 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 14:43:36.880 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testInvalidCredentials ================
+2026-12-17 14:43:37.739 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidEmailFormat ================
+2026-12-17 14:43:41.502 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'fudhjndi@gmail.com' into element: By.id: Email
+2026-12-17 14:43:41.648 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'djywfgehn' into element: By.id: Password
+2026-12-17 14:43:41.758 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:43:52.470 [main] ERROR com.elsokhna.automation.listeners.TestListener - ================ FAILED TEST: testInvalidEmailFormat ================
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.cssSelector: span[data-valmsg-for='Email']
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.53.0', revision: '0501530 05015309ae5a7496b80e496f540d2ecf969532c7'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\5g\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50711}, goog:processID: 19360, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50711/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 11f8d59443ddc5fa581c80bef3ec7438
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.elsokhna.automation.pages.BasePage.waitForVisible(BasePage.java:27)
+	at com.elsokhna.automation.pages.BasePage.getElementText(BasePage.java:55)
+	at com.elsokhna.automation.pages.LoginPage.getEmailValidationMessage(LoginPage.java:45)
+	at com.elsokhna.automation.tests.LoginTest.testInvalidEmailFormat(LoginTest.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+2026-12-17 14:43:52.476 [main] ERROR com.elsokhna.automation.listeners.TestListener - ================ FAILED TEST: testInvalidEmailFormat ================
+java.lang.NoClassDefFoundError: com/elsokhna/automation/utils/ScreenshotUtil
+	at com.elsokhna.automation.listeners.TestListener.onTestFailure(TestListener.java:35)
+	at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
+	at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:285)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:777)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+Caused by: java.lang.ClassNotFoundException: com.elsokhna.automation.utils.ScreenshotUtil
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	... 25 more
+2026-12-17 14:44:08.518 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: target/allure-results
+2026-12-17 14:44:08.524 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: logs
+2026-12-17 14:44:08.525 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: screenshots
+2026-12-17 14:44:09.874 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidCredentials ================
+2026-12-17 14:44:20.370 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 14:44:20.513 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 14:44:20.681 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:44:21.547 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 14:44:21.573 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testInvalidCredentials ================
+2026-12-17 14:44:22.492 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidEmailFormat ================
+2026-12-17 14:44:26.156 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'di' into element: By.id: Email
+2026-12-17 14:44:26.270 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'djywfgehn' into element: By.id: Password
+2026-12-17 14:44:26.379 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:44:26.511 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 14:44:26.513 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testInvalidEmailFormat ================
+2026-12-17 14:45:46.753 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: logs
+2026-12-17 14:45:46.758 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: screenshots
+2026-12-17 14:45:48.093 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidCredentials ================
+2026-12-17 14:45:51.365 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 14:45:51.511 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 14:45:51.630 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:45:51.974 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 14:45:51.990 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testInvalidCredentials ================
+2026-12-17 14:45:52.871 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidEmailFormat ================
+2026-12-17 14:45:56.408 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'di' into element: By.id: Email
+2026-12-17 14:45:56.534 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'djywfgehn' into element: By.id: Password
+2026-12-17 14:45:57.364 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:45:57.581 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 14:45:57.582 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testInvalidEmailFormat ================
+2026-12-17 14:45:58.764 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testScreenshotOnFailure ================
+2026-12-17 14:46:01.996 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 14:46:02.121 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 14:46:02.227 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:46:02.610 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 14:46:02.630 [main] ERROR com.elsokhna.automation.listeners.TestListener - ================ FAILED TEST: testScreenshotOnFailure ================
+java.lang.AssertionError: Intentional failure to verify failure screenshot and log attachment. expected [WRONG_TEXT_TO_TRIGGER_FAILURE] but found [البريد الإلكتروني أو كلمة المرور غير صحيحة]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.elsokhna.automation.tests.LoginTest.testScreenshotOnFailure(LoginTest.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-12-17 14:46:02.912 [main] ERROR io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2026-12-17 14:46:02.914 [main] INFO  com.elsokhna.automation.utils.ScreenshotUtil - Captured and attached screenshot for test: testScreenshotOnFailure
+2026-12-17 14:46:02.914 [main] ERROR io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2026-12-17 14:46:02.914 [main] ERROR io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 2d12aba5-368c-42b3-abc6-8243c7af98b7 not found
+2026-12-17 14:46:16.936 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\5g\AppData\Local\JetBrains\IntelliJIdea2026.3\temp-testng-customsuite.xml
+
+2026-12-17 14:46:16.973 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: target/allure-results
+2026-12-17 14:46:16.976 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: logs
+2026-12-17 14:46:16.976 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: screenshots
+2026-12-17 14:46:18.305 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testScreenshotOnFailure ================
+2026-12-17 14:46:21.645 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 14:46:21.794 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 14:46:21.899 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:46:22.254 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 14:46:22.276 [main] ERROR com.elsokhna.automation.listeners.TestListener - ================ FAILED TEST: testScreenshotOnFailure ================
+java.lang.AssertionError: Intentional failure to verify failure screenshot and log attachment. expected [WRONG_TEXT_TO_TRIGGER_FAILURE] but found [البريد الإلكتروني أو كلمة المرور غير صحيحة]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.elsokhna.automation.tests.LoginTest.testScreenshotOnFailure(LoginTest.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+2026-12-17 14:46:22.609 [main] ERROR io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2026-12-17 14:46:22.610 [main] INFO  com.elsokhna.automation.utils.ScreenshotUtil - Captured and attached screenshot for test: testScreenshotOnFailure
+2026-12-17 14:46:22.610 [main] ERROR io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2026-12-17 14:46:22.611 [main] ERROR io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid b9042d02-6d3c-415e-b39f-bb51d34ab251 not found
+2026-12-17 14:46:32.252 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\5g\AppData\Local\JetBrains\IntelliJIdea2026.3\temp-testng-customsuite.xml
+
+2026-12-17 14:46:32.288 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: target/allure-results
+2026-12-17 14:46:32.291 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: logs
+2026-12-17 14:46:32.292 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: screenshots
+2026-12-17 14:46:33.650 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidCredentials ================
+2026-12-17 14:46:37.197 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 14:46:37.338 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 14:46:37.449 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:46:37.782 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 14:46:37.797 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testInvalidCredentials ================
+2026-12-17 14:46:38.634 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidEmailFormat ================
+2026-12-17 14:46:41.987 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'di' into element: By.id: Email
+2026-12-17 14:46:42.103 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'djywfgehn' into element: By.id: Password
+2026-12-17 14:46:42.225 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:46:42.355 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 14:46:42.357 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testInvalidEmailFormat ================
+2026-12-17 14:46:43.196 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testScreenshotOnFailure ================
+2026-12-17 14:46:46.798 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 14:46:46.926 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 14:46:47.030 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:46:47.406 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 14:46:47.418 [main] ERROR com.elsokhna.automation.listeners.TestListener - ================ FAILED TEST: testScreenshotOnFailure ================
+java.lang.AssertionError: Intentional failure to verify failure screenshot and log attachment. expected [WRONG_TEXT_TO_TRIGGER_FAILURE] but found [البريد الإلكتروني أو كلمة المرور غير صحيحة]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.elsokhna.automation.tests.LoginTest.testScreenshotOnFailure(LoginTest.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+2026-12-17 14:46:47.665 [main] ERROR io.qameta.allure.AllureLifecycle - Could not add attachment: no test is running
+2026-12-17 14:46:47.666 [main] INFO  com.elsokhna.automation.utils.ScreenshotUtil - Captured and attached screenshot for test: testScreenshotOnFailure
+2026-12-17 14:46:47.666 [main] ERROR io.qameta.allure.AllureLifecycle - Could not start step: no test case running
+2026-12-17 14:46:47.666 [main] ERROR io.qameta.allure.AllureLifecycle - Could not stop step: step with uuid 9e6450ab-10ed-48b7-b3b5-e730de863647 not found
+2026-12-17 14:51:08.871 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: logs
+2026-12-17 14:51:08.876 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: screenshots
+2026-12-17 14:51:10.169 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidCredentials ================
+2026-12-17 14:51:13.382 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 14:51:13.525 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 14:51:13.634 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:51:13.958 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 14:51:13.971 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testInvalidCredentials ================
+2026-12-17 14:51:14.713 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidEmailFormat ================
+2026-12-17 14:51:18.058 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'di' into element: By.id: Email
+2026-12-17 14:51:18.198 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'djywfgehn' into element: By.id: Password
+2026-12-17 14:51:18.382 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:51:18.589 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 14:51:18.592 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testInvalidEmailFormat ================
+2026-12-17 14:51:19.461 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testScreenshotOnFailure ================
+2026-12-17 14:51:22.739 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 14:51:22.889 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 14:51:22.990 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:51:23.330 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 14:51:23.359 [main] ERROR com.elsokhna.automation.listeners.TestListener - ================ FAILED TEST: testScreenshotOnFailure ================
+java.lang.AssertionError: Intentional failure to verify failure screenshot and log attachment. expected [WRONG_TEXT_TO_TRIGGER_FAILURE] but found [البريد الإلكتروني أو كلمة المرور غير صحيحة]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.elsokhna.automation.tests.LoginTest.testScreenshotOnFailure(LoginTest.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-12-17 14:51:23.625 [main] INFO  com.elsokhna.automation.utils.ScreenshotUtil - Captured and attached screenshot for test: testScreenshotOnFailure
+2026-12-17 14:51:34.534 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\5g\AppData\Local\JetBrains\IntelliJIdea2026.3\temp-testng-customsuite.xml
+
+2026-12-17 14:51:34.579 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: target/allure-results
+2026-12-17 14:51:34.584 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: logs
+2026-12-17 14:51:34.585 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: screenshots
+2026-12-17 14:51:35.913 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidCredentials ================
+2026-12-17 14:51:39.754 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 14:51:39.952 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 14:51:40.085 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:51:40.448 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 14:51:40.464 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testInvalidCredentials ================
+2026-12-17 14:51:41.256 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidEmailFormat ================
+2026-12-17 14:51:44.761 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'di' into element: By.id: Email
+2026-12-17 14:51:44.885 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'djywfgehn' into element: By.id: Password
+2026-12-17 14:51:45.001 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:51:45.140 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 14:51:45.142 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testInvalidEmailFormat ================
+2026-12-17 14:51:45.884 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testScreenshotOnFailure ================
+2026-12-17 14:51:49.213 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 14:51:49.351 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 14:51:49.464 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:51:51.652 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 14:51:51.664 [main] ERROR com.elsokhna.automation.listeners.TestListener - ================ FAILED TEST: testScreenshotOnFailure ================
+java.lang.AssertionError: Intentional failure to verify failure screenshot and log attachment. expected [WRONG_TEXT_TO_TRIGGER_FAILURE] but found [البريد الإلكتروني أو كلمة المرور غير صحيحة]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.elsokhna.automation.tests.LoginTest.testScreenshotOnFailure(LoginTest.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+2026-12-17 14:56:16.793 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\5g\AppData\Local\JetBrains\IntelliJIdea2026.3\temp-testng-customsuite.xml
+
+2026-12-17 14:56:16.851 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: target/allure-results
+2026-12-17 14:56:16.857 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: logs
+2026-12-17 14:56:16.858 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: screenshots
+2026-12-17 14:56:18.985 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidCredentials ================
+2026-12-17 14:56:23.221 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 14:56:23.380 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 14:56:23.491 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:56:24.083 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 14:56:24.114 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testInvalidCredentials ================
+2026-12-17 14:56:25.007 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testInvalidEmailFormat ================
+2026-12-17 14:56:29.442 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'di' into element: By.id: Email
+2026-12-17 14:56:29.597 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'djywfgehn' into element: By.id: Password
+2026-12-17 14:56:29.769 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:56:29.919 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 14:56:29.922 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testInvalidEmailFormat ================
+2026-12-17 14:56:31.284 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testScreenshotOnFailure ================
+2026-12-17 14:56:36.921 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 14:56:37.051 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 14:56:37.198 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 14:56:37.536 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 14:56:37.547 [main] ERROR com.elsokhna.automation.listeners.TestListener - ================ FAILED TEST: testScreenshotOnFailure ================
+java.lang.AssertionError: Intentional failure to verify failure screenshot and log attachment. expected [WRONG_TEXT_TO_TRIGGER_FAILURE] but found [البريد الإلكتروني أو كلمة المرور غير صحيحة]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.elsokhna.automation.tests.LoginTest.testScreenshotOnFailure(LoginTest.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+2026-12-17 14:56:37.917 [main] INFO  com.elsokhna.automation.utils.ScreenshotUtil - Captured and attached screenshot for test: testScreenshotOnFailure
+2026-12-17 16:17:51.511 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: logs
+2026-12-17 16:17:51.519 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: screenshots
+2026-12-17 16:17:58.070 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:18:03.208 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'di' into element: By.id: Email
+2026-12-17 16:18:06.205 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'SomePassword123!' into element: By.id: Password
+2026-12-17 16:18:06.363 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:18:06.537 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:18:06.571 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:18:07.496 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:18:11.996 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'user.elsokhna.com' into element: By.id: Email
+2026-12-17 16:18:12.145 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'SomePassword123!' into element: By.id: Password
+2026-12-17 16:18:12.256 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:18:12.393 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:18:12.415 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:18:13.353 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:18:16.614 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'user@@elsokhna.com' into element: By.id: Email
+2026-12-17 16:18:16.755 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'SomePassword123!' into element: By.id: Password
+2026-12-17 16:18:16.865 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:18:16.993 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:18:16.994 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:18:17.775 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:18:21.180 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' into element: By.id: Email
+2026-12-17 16:18:21.290 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 16:18:21.449 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:18:21.575 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني مطلوب' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:18:21.576 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:18:22.401 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:18:25.613 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'user@elsokhna.com' into element: By.id: Email
+2026-12-17 16:18:25.753 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' into element: By.id: Password
+2026-12-17 16:18:25.844 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:18:36.031 [main] ERROR com.elsokhna.automation.listeners.TestListener - ================ FAILED TEST: testLoginScenarios ================
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]"}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.53.0', revision: '0501530 05015309ae5a7496b80e496f540d2ecf969532c7'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\5g\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50572}, goog:processID: 11304, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50572/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 25c32a704b49a2db8e7ecd9939b73025
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.elsokhna.automation.pages.BasePage.waitForVisible(BasePage.java:27)
+	at com.elsokhna.automation.pages.BasePage.getElementText(BasePage.java:55)
+	at com.elsokhna.automation.pages.LoginPage.getGeneralErrorMessage(LoginPage.java:53)
+	at com.elsokhna.automation.tests.LoginTest.testLoginScenarios(LoginTest.java:34)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-12-17 16:18:36.270 [main] INFO  com.elsokhna.automation.utils.ScreenshotUtil - Captured and attached screenshot for test: testLoginScenarios
+2026-12-17 16:18:37.116 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:18:40.569 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' into element: By.id: Email
+2026-12-17 16:18:40.686 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' into element: By.id: Password
+2026-12-17 16:18:40.771 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:18:40.906 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني مطلوب' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:18:40.908 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:18:41.726 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:18:46.211 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '   ' into element: By.id: Email
+2026-12-17 16:18:46.338 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'SomePassword123!' into element: By.id: Password
+2026-12-17 16:18:46.455 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:18:46.596 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني مطلوب' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:18:46.598 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:18:47.361 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:18:50.664 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 16:18:50.832 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 16:18:50.937 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:18:51.528 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 16:18:51.530 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:18:52.342 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:18:56.166 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'notfound999@elsokhna.com' into element: By.id: Email
+2026-12-17 16:18:56.361 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'ValidPassword123!' into element: By.id: Password
+2026-12-17 16:18:56.466 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:18:56.921 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 16:18:56.922 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:18:57.718 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:19:02.363 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '  wronguser@elsokhna.com  ' into element: By.id: Email
+2026-12-17 16:19:02.500 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 16:19:02.609 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:19:02.946 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 16:19:02.948 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:19:03.784 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:28:15.455 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\5g\AppData\Local\JetBrains\IntelliJIdea2026.3\temp-testng-customsuite.xml
+
+2026-12-17 16:28:15.532 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: target/allure-results
+2026-12-17 16:28:15.536 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: logs
+2026-12-17 16:28:15.537 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: screenshots
+2026-12-17 16:28:17.856 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:28:21.470 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'alisalama43@gmail.com' into element: By.id: Email
+2026-12-17 16:28:21.642 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '123456' into element: By.id: Password
+2026-12-17 16:28:21.768 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:28:31.943 [main] ERROR com.elsokhna.automation.listeners.TestListener - ================ FAILED TEST: testLoginScenarios ================
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]"}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.53.0', revision: '0501530 05015309ae5a7496b80e496f540d2ecf969532c7'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\5g\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50110}, goog:processID: 16072, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50110/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: aa1643628c5b8120884a0ae7f238e511
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.elsokhna.automation.pages.BasePage.waitForVisible(BasePage.java:27)
+	at com.elsokhna.automation.pages.BasePage.getElementText(BasePage.java:55)
+	at com.elsokhna.automation.pages.LoginPage.getGeneralErrorMessage(LoginPage.java:53)
+	at com.elsokhna.automation.tests.LoginTest.testLoginScenarios(LoginTest.java:34)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+2026-12-17 16:28:32.560 [main] INFO  com.elsokhna.automation.utils.ScreenshotUtil - Captured and attached screenshot for test: testLoginScenarios
+2026-12-17 16:28:33.517 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:28:37.056 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'di' into element: By.id: Email
+2026-12-17 16:28:37.218 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'SomePassword123!' into element: By.id: Password
+2026-12-17 16:28:37.354 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:28:37.495 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:28:37.499 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:28:38.312 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:28:42.475 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'user.elsokhna.com' into element: By.id: Email
+2026-12-17 16:28:42.608 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'SomePassword123!' into element: By.id: Password
+2026-12-17 16:28:42.739 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:28:42.877 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:28:42.879 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:28:43.623 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:28:47.344 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'user@@elsokhna.com' into element: By.id: Email
+2026-12-17 16:28:47.479 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'SomePassword123!' into element: By.id: Password
+2026-12-17 16:28:47.596 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:28:47.742 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:28:47.744 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:28:48.500 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:28:52.474 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' into element: By.id: Email
+2026-12-17 16:28:52.629 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 16:28:52.739 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:28:52.904 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني مطلوب' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:28:52.906 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:28:53.736 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:28:58.434 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'user@elsokhna.com' into element: By.id: Email
+2026-12-17 16:28:58.633 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' into element: By.id: Password
+2026-12-17 16:28:58.729 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:29:08.967 [main] ERROR com.elsokhna.automation.listeners.TestListener - ================ FAILED TEST: testLoginScenarios ================
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]"}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.53.0', revision: '0501530 05015309ae5a7496b80e496f540d2ecf969532c7'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\5g\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50254}, goog:processID: 14920, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50254/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 245a7b8c9bdb1a35665627e86be78c86
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.elsokhna.automation.pages.BasePage.waitForVisible(BasePage.java:27)
+	at com.elsokhna.automation.pages.BasePage.getElementText(BasePage.java:55)
+	at com.elsokhna.automation.pages.LoginPage.getGeneralErrorMessage(LoginPage.java:53)
+	at com.elsokhna.automation.tests.LoginTest.testLoginScenarios(LoginTest.java:34)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+2026-12-17 16:29:10.248 [main] INFO  com.elsokhna.automation.utils.ScreenshotUtil - Captured and attached screenshot for test: testLoginScenarios
+2026-12-17 16:29:11.154 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:29:15.821 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' into element: By.id: Email
+2026-12-17 16:29:15.922 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' into element: By.id: Password
+2026-12-17 16:29:16.004 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:29:16.133 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني مطلوب' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:29:16.136 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:29:16.859 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:29:20.370 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '   ' into element: By.id: Email
+2026-12-17 16:29:20.476 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'SomePassword123!' into element: By.id: Password
+2026-12-17 16:29:20.562 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:29:20.690 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني مطلوب' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:29:20.692 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:29:21.505 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:29:25.585 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 16:29:25.704 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 16:29:25.825 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:29:26.488 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 16:29:26.489 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:29:27.395 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:29:30.853 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'notfound999@elsokhna.com' into element: By.id: Email
+2026-12-17 16:29:30.983 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'ValidPassword123!' into element: By.id: Password
+2026-12-17 16:29:31.078 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:29:31.396 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 16:29:31.398 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:29:32.151 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:29:35.825 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '  wronguser@elsokhna.com  ' into element: By.id: Email
+2026-12-17 16:29:35.941 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 16:29:36.032 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:29:36.342 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 16:29:36.344 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:29:37.184 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:29:40.423 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' OR '1'='1' into element: By.id: Email
+2026-12-17 16:29:40.540 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' OR '1'='1' into element: By.id: Password
+2026-12-17 16:29:40.645 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:29:40.765 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:29:40.766 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:29:41.638 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:29:45.093 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'admin@elsokhna.com'--' into element: By.id: Email
+2026-12-17 16:29:45.229 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'anything' into element: By.id: Password
+2026-12-17 16:29:45.332 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:29:45.462 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:29:45.464 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:29:46.323 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:29:50.884 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 16:29:51.195 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' OR '1'='1' --' into element: By.id: Password
+2026-12-17 16:29:51.457 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:29:53.613 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 16:29:53.615 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:36:50.576 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\5g\AppData\Local\JetBrains\IntelliJIdea2026.3\temp-testng-customsuite.xml
+
+2026-12-17 16:36:50.663 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: target/allure-results
+2026-12-17 16:36:50.668 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: logs
+2026-12-17 16:36:50.669 [main] INFO  com.elsokhna.automation.utils.FileCleaner - Cleaned directory successfully: screenshots
+2026-12-17 16:36:54.363 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:36:56.871 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'alisalama43@gmail.com' into element: By.id: Email
+2026-12-17 16:36:57.019 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '123456' into element: By.id: Password
+2026-12-17 16:36:57.102 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:37:07.257 [main] ERROR com.elsokhna.automation.listeners.TestListener - ================ FAILED TEST: testLoginScenarios ================
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]"}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.53.0', revision: '0501530 05015309ae5a7496b80e496f540d2ecf969532c7'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\5g\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50062}, goog:processID: 14092, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50062/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d6b1092bbd3644e839c19fd7a26a96cd
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.elsokhna.automation.pages.BasePage.waitForVisible(BasePage.java:27)
+	at com.elsokhna.automation.pages.BasePage.getElementText(BasePage.java:55)
+	at com.elsokhna.automation.pages.LoginPage.getGeneralErrorMessage(LoginPage.java:53)
+	at com.elsokhna.automation.tests.LoginTest.testLoginScenarios(LoginTest.java:34)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+2026-12-17 16:37:07.555 [main] INFO  com.elsokhna.automation.utils.ScreenshotUtil - Captured and attached screenshot for test: testLoginScenarios
+2026-12-17 16:37:08.445 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:37:12.699 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'di' into element: By.id: Email
+2026-12-17 16:37:12.871 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'SomePassword123!' into element: By.id: Password
+2026-12-17 16:37:13.053 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:37:13.271 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:37:13.279 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:37:14.068 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:37:18.596 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'user.elsokhna.com' into element: By.id: Email
+2026-12-17 16:37:18.806 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'SomePassword123!' into element: By.id: Password
+2026-12-17 16:37:18.993 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:37:19.233 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:37:19.237 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:37:20.160 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:37:23.692 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'user@@elsokhna.com' into element: By.id: Email
+2026-12-17 16:37:23.799 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'SomePassword123!' into element: By.id: Password
+2026-12-17 16:37:23.888 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:37:23.992 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:37:23.993 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:37:25.121 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:37:28.478 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' into element: By.id: Email
+2026-12-17 16:37:28.587 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 16:37:28.667 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:37:28.841 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني مطلوب' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:37:28.844 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:37:30.030 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:37:33.392 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'user@elsokhna.com' into element: By.id: Email
+2026-12-17 16:37:33.497 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' into element: By.id: Password
+2026-12-17 16:37:33.570 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:37:43.895 [main] ERROR com.elsokhna.automation.listeners.TestListener - ================ FAILED TEST: testLoginScenarios ================
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]"}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.53.0', revision: '0501530 05015309ae5a7496b80e496f540d2ecf969532c7'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:\Users\5g\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50223}, goog:processID: 11656, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50223/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a4c76a1d706acf9cd837f8114b1a0956
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.elsokhna.automation.pages.BasePage.waitForVisible(BasePage.java:27)
+	at com.elsokhna.automation.pages.BasePage.getElementText(BasePage.java:55)
+	at com.elsokhna.automation.pages.LoginPage.getGeneralErrorMessage(LoginPage.java:53)
+	at com.elsokhna.automation.tests.LoginTest.testLoginScenarios(LoginTest.java:34)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+2026-12-17 16:37:44.679 [main] INFO  com.elsokhna.automation.utils.ScreenshotUtil - Captured and attached screenshot for test: testLoginScenarios
+2026-12-17 16:37:46.086 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:37:49.340 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' into element: By.id: Email
+2026-12-17 16:37:49.433 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' into element: By.id: Password
+2026-12-17 16:37:49.505 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:37:49.624 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني مطلوب' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:37:49.625 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:37:50.652 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:37:54.796 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '   ' into element: By.id: Email
+2026-12-17 16:37:54.896 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'SomePassword123!' into element: By.id: Password
+2026-12-17 16:37:55.076 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:37:55.242 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني مطلوب' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:37:55.243 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:37:56.208 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:38:00.717 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 16:38:00.884 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 16:38:01.051 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:38:01.566 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 16:38:01.570 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:38:02.570 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:38:06.923 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'notfound999@elsokhna.com' into element: By.id: Email
+2026-12-17 16:38:07.036 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'ValidPassword123!' into element: By.id: Password
+2026-12-17 16:38:07.122 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:38:07.497 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 16:38:07.500 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:38:08.739 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:38:13.026 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '  wronguser@elsokhna.com  ' into element: By.id: Email
+2026-12-17 16:38:13.135 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'WrongPass123!' into element: By.id: Password
+2026-12-17 16:38:13.216 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:38:13.513 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 16:38:13.514 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:38:14.515 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:38:18.381 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' OR '1'='1' into element: By.id: Email
+2026-12-17 16:38:18.527 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' OR '1'='1' into element: By.id: Password
+2026-12-17 16:38:18.612 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:38:18.718 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:38:18.719 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:38:19.692 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:38:23.211 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'admin@elsokhna.com'--' into element: By.id: Email
+2026-12-17 16:38:23.319 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'anything' into element: By.id: Password
+2026-12-17 16:38:23.400 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:38:23.508 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:38:23.510 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:38:24.711 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:38:28.029 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 16:38:28.137 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '' OR '1'='1' --' into element: By.id: Password
+2026-12-17 16:38:28.218 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:38:28.700 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 16:38:28.701 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:38:30.034 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:38:33.296 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '<script>alert('XSS')</script>' into element: By.id: Email
+2026-12-17 16:38:33.404 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'Password123!' into element: By.id: Password
+2026-12-17 16:38:33.486 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:38:33.588 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'صيغة البريد الإلكتروني غير صحيحة' from element: By.cssSelector: span[data-valmsg-for='Email']
+2026-12-17 16:38:33.589 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:38:34.584 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:38:37.902 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 16:38:38.024 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '<img src=x onerror=alert(1)>' into element: By.id: Password
+2026-12-17 16:38:38.122 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:38:38.469 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 16:38:38.470 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:38:39.440 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:38:42.861 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@elsokhna.com' into element: By.id: Email
+2026-12-17 16:38:42.998 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'Password123!' into element: By.id: Password
+2026-12-17 16:38:43.075 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:38:43.452 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 16:38:43.455 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
+2026-12-17 16:38:44.268 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ STARTING TEST: testLoginScenarios ================
+2026-12-17 16:38:47.731 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing 'wronguser@elsokhna.com' into element: By.id: Email
+2026-12-17 16:38:47.841 [main] INFO  com.elsokhna.automation.pages.LoginPage - Typing '!@#$%^&*()_+-=[]{}|;':",./<>?' into element: By.id: Password
+2026-12-17 16:38:47.928 [main] INFO  com.elsokhna.automation.pages.LoginPage - Clicking element: By.cssSelector: form[action='/Account/Login'] button[type='submit']
+2026-12-17 16:38:48.278 [main] INFO  com.elsokhna.automation.pages.LoginPage - Retrieved text 'البريد الإلكتروني أو كلمة المرور غير صحيحة' from element: By.xpath: //div[contains(@class,'text-danger') or contains(@class,'alert') or contains(@class,'validation-summary')]//li | //*[contains(text(),'البريد الإلكتروني أو كلمة المرور غير صحيحة')]
+2026-12-17 16:38:48.280 [main] INFO  com.elsokhna.automation.listeners.TestListener - ================ PASSED TEST: testLoginScenarios ================
